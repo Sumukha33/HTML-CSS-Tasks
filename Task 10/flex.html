@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Image Layout</title>
+  <style>
+    .container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 600px;
+      height: 300px;
+      border: 1px solid #eee;
+      background-color: white;
+      font-family: Arial, sans-serif;
+    }
+
+    .left-section {
+      flex: 1;
+      position: relative;
+    }
+
+    .left-section img {
+      height: 100%;
+      object-fit: cover;
+      width: 400px;
+      display: block;
+    }
+
+    .center-section {
+      flex: 2;
+      background-color: white;
+    }
+
+    .right-section {
+      flex: 1;
+      background-color: deepskyblue;
+      height: 100%;
+    }
+
+    .name-label {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      color: gray;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="left-section">
+      <span class="name-label">Chris Tomlin</span>
+      <img src="chris tomlin.jpeg" alt="Chris Tomlin">
+    </div>
+    <div class="center-section"></div>
+    <div class="right-section"></div>
+  </div>
+</body>
+</html>
